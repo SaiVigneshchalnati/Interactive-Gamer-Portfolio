@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-dark-bg text-white overflow-x-hidden;
+  font-family: 'Inter', sans-serif;
+  cursor: none;
+}
+
+a,
+button,
+[role="button"] {
+  cursor: none !important;
+}
+
+.font-code {
+  font-family: 'Fira Code', monospace;
+}
+
+.font-game {
+  font-family: 'Orbitron', sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-dark-bg;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-neon-purple rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-neon-green;
+}
+
+.neon-text {
+  text-shadow:
+    0 0 5px #fff,
+    0 0 10px #fff,
+    0 0 20px #b026ff,
+    0 0 40px #b026ff,
+    0 0 80px #b026ff;
+  animation: neon-pulse 1.5s infinite alternate;
+}
+
+@keyframes neon-pulse {
+  from {
+    text-shadow:
+      0 0 5px #fff,
+      0 0 10px #fff,
+      0 0 20px #b026ff,
+      0 0 40px #b026ff,
+      0 0 80px #b026ff;
+  }
+
+  to {
+    text-shadow:
+      0 0 2px #fff,
+      0 0 5px #fff,
+      0 0 10px #b026ff,
+      0 0 20px #b026ff,
+      0 0 40px #b026ff;
+  }
+}
